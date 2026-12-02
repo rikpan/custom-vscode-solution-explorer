@@ -57,7 +57,7 @@
     "command.updatePackageVersion.title": "Update package version",
     "command.updatePackagesVersion.title": "Update packages version",
     "command.watchRun.title": "Watch Run",
-    "config.altSolutionFolders.description": "If there is no solution in the workplace root folder, it will search for solutions in any of these folders.",
+    "config.altSolutionFolders.description": "Folders to search for solutions when `vssolution.openSolutions.inAltFolders` is on, relative to the workspace folder. Set a folder to `true` to also search its subfolders, or `false` to search only that folder. A plain list of folder names still works and searches only those folders.",
     "config.customCommands.description": "Sets custom the terminal commands.",
     "config.defaultMsBuildConfiguration.description": "Default value for the $(Configuration) MSBuild property used to evaluate Condition attributes when reading project files.",
     "config.defaultMsBuildPlatform.description": "Default value for the $(Platform) MSBuild property used to evaluate Condition attributes when reading project files.",

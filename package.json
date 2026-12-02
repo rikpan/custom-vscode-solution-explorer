@@ -2,7 +2,7 @@
 	"name": "custom-vscode-solution-explorer",
 	"displayName": "custom-vscode-solution-explorer",
 	"description": "Visual Studio .sln file explorer for Visual Studio Code",
-	"version": "0.9.13",
+	"version": "0.9.16",
 	"license": "MIT",
 	"publisher": "rikpan",
 	"icon": "images/icon.png",
@@ -952,14 +952,14 @@
 					"description": "%config.xmlClosingTagSpace.description%"
 				},
 				"vssolution.altSolutionFolders": {
-					"type": "array",
-					"items": {
-						"type": "string"
+					"type": "object",
+					"additionalProperties": {
+						"type": "boolean"
 					},
-					"default": [
-						"src"
-					],
-					"description": "%config.altSolutionFolders.description%"
+					"default": {
+						"src": false
+					},
+					"markdownDescription": "%config.altSolutionFolders.description%"
 				},
 				"vssolution.win32Encoding": {
 					"type": "object",
@@ -1073,6 +1073,7 @@
 		"compile:tests": "tsc -p tsconfig.tests.json",
 		"test": "npm run test:unit",
 		"test:editor-focus": "node --test tests/editorFocus.test.cjs",
+		"test:multi-solution": "node --test tests/multiSolution.test.cjs",
 		"test:updater": "node --test tests/updater.test.cjs",
 		"test:unit": "npm run compile:tests && node --require ./scripts/register-test-aliases.js --test .tmp-tests/tests/**/*.test.js",
 		"translations:generate": "node ./scripts/generate-all-translations.js",

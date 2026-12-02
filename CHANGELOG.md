@@ -2,6 +2,15 @@
 
 All notable changes to the "vscode-solution-explorer" extension will be documented in this file.
 
+## 0.9.16
+
+Every found solution is shown at the same time again.
+
+- `vssolution.altSolutionFolders` gives each folder its own switch for searching its subfolders, for example `{ "Client/U3DProject": false, "Server": false, "Shared": true }`. The older list of folder names still works and searches only the listed folders.
+- Searching subfolders skips generated folders such as `Library`, `Temp`, `obj`, `bin`, `node_modules` and `.vs`, so copies of a solution kept there are not listed twice.
+- The solution list is rescanned on each load instead of reusing the list cached at startup, which hid solutions added later.
+- A solution that fails to load no longer stops the other solutions from being added to the tree.
+
 ## 0.9.13
 
 Automatic updates from GitHub Releases: the extension checks once a day for a newer release, downloads its `.vsix`, verifies it and installs it, then offers to reload the window. The new `vssolution.update.mode` setting chooses between `auto`, `notify` and `off`, and the `Solution Explorer: Check for Updates` command checks on demand.

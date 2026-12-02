@@ -57,7 +57,7 @@
     "command.updatePackageVersion.title": "更新包版本",
     "command.updatePackagesVersion.title": "更新多个包的版本",
     "command.watchRun.title": "以 watch 模式运行",
-    "config.altSolutionFolders.description": "如果工作区根文件夹中没有解决方案，将在这些文件夹中搜索解决方案。",
+    "config.altSolutionFolders.description": "当 `vssolution.openSolutions.inAltFolders` 开启时要查找解决方案的文件夹，相对于工作区文件夹。值为 `true` 时同时查找其子文件夹，`false` 时只查找该文件夹。旧的文件夹名列表写法仍然可用，只查找列出的文件夹本身。",
     "config.customCommands.description": "设置自定义终端命令。",
     "config.defaultMsBuildConfiguration.description": "读取项目文件时用于评估 Condition 属性的 MSBuild $(Configuration) 属性的默认值。",
     "config.defaultMsBuildPlatform.description": "读取项目文件时用于评估 Condition 属性的 MSBuild $(Platform) 属性的默认值。",

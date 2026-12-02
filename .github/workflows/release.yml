@@ -44,6 +44,7 @@ jobs:
         run: |
           npm run test:updater
           npm run test:editor-focus
+          npm run test:multi-solution
 
       - name: Package
         run: node scripts/package-vsix.js "$RUNNER_TEMP/vsix"

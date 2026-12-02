@@ -364,7 +364,7 @@ You can configure the extension in the Visual Studio Code settings panel:
 
 - `vssolution.xmlspaces` Spaces to be used for indenting XML output. It could be a number or an string. ex. "2", " " or "\t".
 
-- `vssolution.altSolutionFolders` If there is no solution in the workplace root folder, it will search for solutions in any of these folders.
+- `vssolution.altSolutionFolders` Folders to search for solutions when `vssolution.openSolutions.inAltFolders` is on. Each folder is set to `true` to also search its subfolders, or `false` to search only that folder, for example `{ "Client": false, "Shared": true }`.
 
 - `vssolution.win32Encoding` Win32 "codepage" to "iconv.js" encoding equivalences.
 
@@ -438,9 +438,9 @@ You can configure the extension in the Visual Studio Code settings panel:
 
     "vssolution.xmlspaces": "2",
 
-    "vssolution.altSolutionFolders": [
-        "src"
-    ],
+    "vssolution.altSolutionFolders": {
+        "src": false
+    },
 
     "vssolution.win32Encoding": {
         "932": "Shift_JIS",
