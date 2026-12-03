@@ -45,6 +45,7 @@ jobs:
           npm run test:updater
           npm run test:editor-focus
           npm run test:multi-solution
+          npm run test:project-glob
 
       - name: Package
         run: node scripts/package-vsix.js "$RUNNER_TEMP/vsix"

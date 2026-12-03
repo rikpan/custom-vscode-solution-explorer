@@ -2,6 +2,13 @@
 
 All notable changes to the "vscode-solution-explorer" extension will be documented in this file.
 
+## 0.9.17
+
+Projects that include their sources with an MSBuild glob, such as `<Compile Include="../../Client/.../**/*.cs" />`, list those files again on Windows. A glob and the path it is matched against are now compared with the same separator, and leading `..` segments are recognized whichever slash is used.
+
+- A glob must match to the end of the name, so `**/*.cs` no longer lists the `.cs.meta` files Unity writes next to the sources.
+- Files included from outside the project folder are placed under their `LinkBase` relative to the folder the glob starts in, instead of under a folder cut out of the middle of the path (such as `oject`).
+
 ## 0.9.16
 
 Every found solution is shown at the same time again.
